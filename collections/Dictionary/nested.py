@@ -37,3 +37,15 @@ print([i for i in marks if "sql" in marks[i] and marks[i]["sql"] > 65])
 # task
 
 # list where each key is sub and value is the average of mark of each student of that sub
+
+new = {}
+average_sum = {}
+for i in marks:
+    for j, k in marks[i].items():
+        if j in new:
+            new[j] += k
+        else:
+            new[j] = k
+for item in new:
+    new[item] /= 3
+print(new)
