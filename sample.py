@@ -1,1 +1,0 @@
-# Django is a python frameworkDon
